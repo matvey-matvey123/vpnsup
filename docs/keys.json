@@ -1,18 +1,10 @@
 {
-  "updated_at": "2026-11-29 03:11 UTC",
+  "updated_at": "2026-11-29 12:23 UTC",
   "baltics": {
-    "best": "vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.181:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%2C%20Tallinn%20%7C%20%5BBL%5D",
-    "top10": [
-      {
-        "key": "vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.181:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%2C%20Tallinn%20%7C%20%5BBL%5D",
-        "host": "196.198.111.181",
-        "port": 8443,
-        "latency_ms": 159.7,
-        "first_seen": "2026-11-29T03:11:31Z"
-      }
-    ],
-    "total_working": 1,
-    "total": 1
+    "best": null,
+    "top10": [],
+    "total_working": 0,
+    "total": 0
   },
   "finland": {
     "best": null,
@@ -21,111 +13,111 @@
     "total": 8
   },
   "germany": {
-    "best": "vless://3692de53-42e6-4aed-a522-40ec355dcd2f@104.17.70.206:8443?security=tls&encryption=none&insecure=0&host=free.sahanwickramasinghe.com&fp=firefox&type=ws&allowInsecure=0&sni=free.sahanwickramasinghe.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+    "best": "vless://3692de53-42e6-4aed-a522-40ec355dcd2f@104.17.70.206:8443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=free.sahanwickramasinghe.com&fp=safari&type=ws&allowInsecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
     "top10": [
       {
-        "key": "vless://3692de53-42e6-4aed-a522-40ec355dcd2f@104.17.70.206:8443?security=tls&encryption=none&insecure=0&host=free.sahanwickramasinghe.com&fp=firefox&type=ws&allowInsecure=0&sni=free.sahanwickramasinghe.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+        "key": "vless://3692de53-42e6-4aed-a522-40ec355dcd2f@104.17.70.206:8443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=free.sahanwickramasinghe.com&fp=safari&type=ws&allowInsecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
         "host": "104.17.70.206",
         "port": 8443,
-        "latency_ms": 8.4,
-        "first_seen": "2026-11-29T03:11:36Z"
+        "latency_ms": 1.7,
+        "first_seen": "2026-11-29T12:23:32Z"
       },
       {
-        "key": "vless://3692de53-42e6-4aed-a522-40ec355dcd2f@104.17.70.206:8443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=free.sahanwickramasinghe.com&fp=chrome&type=ws&allowInsecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-        "host": "104.17.70.206",
+        "key": "vless://3692de53-42e6-4aed-a522-40ec355dcd2f@104.27.97.42:8443?security=tls&alpn=http/1.1&host=free.sahanwickramasinghe.com&type=ws&sni=free.sahanwickramasinghe.com&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+        "host": "104.27.97.42",
         "port": 8443,
-        "latency_ms": 8.6,
-        "first_seen": "2026-11-28T22:27:57Z"
+        "latency_ms": 1.8,
+        "first_seen": "2026-11-29T12:23:32Z"
+      },
+      {
+        "key": "vless://cbfdab46-e183-4cc3-bab9-df954c8c601e@104.21.67.80:8443?security=tls&sni=cdn.memoracle.ir&fp=chrome&type=ws&host=cdn.memoracle.ir&path=%2Fvless-ws#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D",
+        "host": "104.21.67.80",
+        "port": 8443,
+        "latency_ms": 1.8,
+        "first_seen": "2026-11-29T12:23:32Z"
+      },
+      {
+        "key": "vless://e58384f2-76ba-400b-ae0a-8271b4c9c310@188.114.97.6:443?security=tls&type=xhttp&path=%2Fapi%2Fv1%2Fstream&host=crm.dpdns.org&packetEncoding=xudp&alpn=h2%2Chttp%2F1.1&sni=crm.dpdns.org&mode=auto&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%28Innenstadt%20I%29%20%7C%20%5BBL%5D",
+        "host": "188.114.97.6",
+        "port": 443,
+        "latency_ms": 1.8,
+        "first_seen": "2026-11-29T12:23:32Z"
       },
       {
         "key": "vless://3692de53-42e6-4aed-a522-40ec355dcd2f@104.27.97.42:8443?security=tls&alpn=http%2F1.1&host=free.sahanwickramasinghe.com&fp=edge&type=ws&sni=free.sahanwickramasinghe.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
         "host": "104.27.97.42",
         "port": 8443,
-        "latency_ms": 8.6,
+        "latency_ms": 1.9,
         "first_seen": "2026-11-29T03:11:36Z"
       },
       {
         "key": "vless://3692de53-42e6-4aed-a522-40ec355dcd2f@104.27.97.42:8443?security=tls&alpn=http%2F1.1&host=free.sahanwickramasinghe.com&type=ws&sni=free.sahanwickramasinghe.com&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
         "host": "104.27.97.42",
         "port": 8443,
-        "latency_ms": 8.6,
+        "latency_ms": 2.0,
         "first_seen": "2026-11-29T03:11:36Z"
+      },
+      {
+        "key": "vless://e58384f2-76ba-400b-ae0a-8271b4c9c310@188.114.97.6:443?security=tls&type=xhttp&path=%2Fapi%2Fv1%2Fstream&host=crm.dpdns.org&packetEncoding=xudp&alpn=h2%2Chttp%2F1.1&sni=crm.dpdns.org&fp=unsafe&mode=auto#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%28Innenstadt%20I%29%20%7C%20%5BBL%5D",
+        "host": "188.114.97.6",
+        "port": 443,
+        "latency_ms": 2.0,
+        "first_seen": "2026-11-29T12:23:32Z"
+      },
+      {
+        "key": "vless://e58384f2-76ba-400b-ae0a-8271b4c9c310@188.114.97.6:443?type=xhttp&security=tls&sni=crm.dpdns.org&path=%2Fapi%2Fv1%2Fstream&host=crm.dpdns.org&mode=auto&fp=qq#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%28Innenstadt%20I%29%20%7C%20%5BBL%5D",
+        "host": "188.114.97.6",
+        "port": 443,
+        "latency_ms": 2.1,
+        "first_seen": "2026-11-29T12:23:32Z"
       },
       {
         "key": "vless://3692de53-42e6-4aed-a522-40ec355dcd2f@104.17.70.206:8443?security=tls&encryption=none&insecure=0&host=free.sahanwickramasinghe.com&fp=android&type=ws&allowInsecure=0&sni=free.sahanwickramasinghe.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
         "host": "104.17.70.206",
         "port": 8443,
-        "latency_ms": 8.7,
+        "latency_ms": 2.2,
         "first_seen": "2026-11-27T23:40:14Z"
-      },
-      {
-        "key": "vless://3692de53-42e6-4aed-a522-40ec355dcd2f@104.17.70.206:8443?security=tls&encryption=none&insecure=0&host=free.sahanwickramasinghe.com&fp=chrome&type=ws&allowInsecure=0&sni=free.sahanwickramasinghe.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-        "host": "104.17.70.206",
-        "port": 8443,
-        "latency_ms": 8.7,
-        "first_seen": "2026-11-29T03:11:36Z"
       },
       {
         "key": "vless://3692de53-42e6-4aed-a522-40ec355dcd2f@104.17.70.206:8443?type=ws&security=tls&host=free.sahanwickramasinghe.com&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
         "host": "104.17.70.206",
         "port": 8443,
-        "latency_ms": 8.7,
+        "latency_ms": 2.2,
         "first_seen": "2026-11-29T03:11:36Z"
-      },
-      {
-        "key": "vless://3692de53-42e6-4aed-a522-40ec355dcd2f@104.17.70.206:8443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=free.sahanwickramasinghe.com&type=ws&allowInsecure=0&sni=free.sahanwickramasinghe.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-        "host": "104.17.70.206",
-        "port": 8443,
-        "latency_ms": 8.8,
-        "first_seen": "2026-11-29T03:11:36Z"
-      },
-      {
-        "key": "vless://3692de53-42e6-4aed-a522-40ec355dcd2f@104.17.70.206:8443?security=tls&encryption=none&insecure=0&host=free.sahanwickramasinghe.com&fp=ios&type=ws&allowInsecure=0&sni=free.sahanwickramasinghe.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-        "host": "104.17.70.206",
-        "port": 8443,
-        "latency_ms": 8.8,
-        "first_seen": "2026-11-28T15:59:33Z"
-      },
-      {
-        "key": "vless://3692de53-42e6-4aed-a522-40ec355dcd2f@104.17.70.206:8443?security=tls&encryption=none&insecure=0&host=free.sahanwickramasinghe.com&fp=safari&type=ws&allowInsecure=0&sni=free.sahanwickramasinghe.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-        "host": "104.17.70.206",
-        "port": 8443,
-        "latency_ms": 8.8,
-        "first_seen": "2026-11-28T06:48:06Z"
       }
     ],
-    "total_working": 23,
-    "total": 23
+    "total_working": 29,
+    "total": 29
   },
   "sweden": {
-    "best": "vless://9f749472-c636-4c5a-af51-7f8feefaac81@ws.dhafhdtjdti.site:2053?encryption=none&security=tls&sni=ws.dhafhdtjdti.site&type=ws#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+    "best": "vless://9f749472-c636-4c5a-af51-7f8feefaac81@ws.dhafhdtjdti.site:2053?path=/&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=ws.dhafhdtjdti.site#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
     "top10": [
+      {
+        "key": "vless://9f749472-c636-4c5a-af51-7f8feefaac81@ws.dhafhdtjdti.site:2053?path=/&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=ws.dhafhdtjdti.site#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+        "host": "ws.dhafhdtjdti.site",
+        "port": 2053,
+        "latency_ms": 1.5,
+        "first_seen": "2026-11-27T23:40:19Z"
+      },
       {
         "key": "vless://9f749472-c636-4c5a-af51-7f8feefaac81@ws.dhafhdtjdti.site:2053?encryption=none&security=tls&sni=ws.dhafhdtjdti.site&type=ws#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
         "host": "ws.dhafhdtjdti.site",
         "port": 2053,
-        "latency_ms": 8.5,
+        "latency_ms": 1.7,
         "first_seen": "2026-11-27T23:40:19Z"
       },
       {
         "key": "vless://9f749472-c636-4c5a-af51-7f8feefaac81@ws.dhafhdtjdti.site:2053?&security=tls&fp=chrome&sni=ws.dhafhdtjdti.site&type=ws&headerType=none&host=ws.dhafhdtjdti.site&path=%2F#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
         "host": "ws.dhafhdtjdti.site",
         "port": 2053,
-        "latency_ms": 8.5,
-        "first_seen": "2026-11-27T23:40:19Z"
-      },
-      {
-        "key": "vless://9f749472-c636-4c5a-af51-7f8feefaac81@ws.dhafhdtjdti.site:2053?path=/&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=ws.dhafhdtjdti.site#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-        "host": "ws.dhafhdtjdti.site",
-        "port": 2053,
-        "latency_ms": 8.5,
+        "latency_ms": 1.7,
         "first_seen": "2026-11-27T23:40:19Z"
       },
       {
         "key": "vless://9f749472-c636-4c5a-af51-7f8feefaac81@ws.dhafhdtjdti.site:2053?type=ws&security=tls&sni=ws.dhafhdtjdti.site&path=%2F&host=ws.dhafhdtjdti.site#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
         "host": "ws.dhafhdtjdti.site",
         "port": 2053,
-        "latency_ms": 8.9,
+        "latency_ms": 1.8,
         "first_seen": "2026-11-28T06:48:11Z"
       }
     ],
@@ -133,81 +125,18 @@
     "total": 4
   },
   "netherlands": {
-    "best": "vless://eaf76557-2219-4799-8171-d7020adfefd0@104.18.151.231:443?encryption=none&host=steep-lake-615e.xeremed6978165.workers.dev&path=/ws&security=tls&sni=steep-lake-615e.xeremed6978165.workers.dev&type=ws#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+    "best": "vless://a3174fd7-cc06-4134-80ee-ebd585ca4739@elsa.netvia.ir:2053?alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&fp=chrome&host=neo.netvia.ir&mode=auto&path=%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F%2F&security=tls&sni=neo.netvia.ir&type=xhttp#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
     "top10": [
       {
-        "key": "vless://eaf76557-2219-4799-8171-d7020adfefd0@104.18.151.231:443?encryption=none&host=steep-lake-615e.xeremed6978165.workers.dev&path=/ws&security=tls&sni=steep-lake-615e.xeremed6978165.workers.dev&type=ws#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-        "host": "104.18.151.231",
-        "port": 443,
-        "latency_ms": 8.2,
-        "first_seen": "2026-11-29T03:11:36Z"
-      },
-      {
-        "key": "vless://eaf76557-2219-4799-8171-d7020adfefd0@104.18.151.231:443?security=tls&type=ws&path=%2Fws&host=hidden-star-98c5.tebohi79684008.workers.dev&packetEncoding=xudp&sni=hidden-star-98c5.tebohi79684008.workers.dev&fp=chrome&encryption=none#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-        "host": "104.18.151.231",
-        "port": 443,
-        "latency_ms": 8.4,
-        "first_seen": "2026-11-29T03:11:36Z"
-      },
-      {
-        "key": "vless://eaf76557-2219-4799-8171-d7020adfefd0@104.18.151.231:443?type=ws&security=tls&fp=chrome&host=jolly-silence-83b2.kidat76098.workers.dev#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-        "host": "104.18.151.231",
-        "port": 443,
-        "latency_ms": 8.4,
-        "first_seen": "2026-11-29T03:11:36Z"
-      },
-      {
-        "key": "vless://eaf76557-2219-4799-8171-d7020adfefd0@104.18.151.231:443?type=ws&security=tls&fp=chrome&host=muddy-star-d195.aboumansour10313.workers.dev#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-        "host": "104.18.151.231",
-        "port": 443,
-        "latency_ms": 8.4,
-        "first_seen": "2026-11-29T03:11:36Z"
-      },
-      {
-        "key": "vless://eaf76557-2219-4799-8171-d7020adfefd0@45.130.125.151:443?type=ws&security=tls&fp=firefox&host=fancy-mouse-6aff.wixit71180.workers.dev#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-        "host": "45.130.125.151",
-        "port": 443,
-        "latency_ms": 8.4,
-        "first_seen": "2026-11-29T03:11:36Z"
-      },
-      {
-        "key": "vless://eaf76557-2219-4799-8171-d7020adfefd0@104.18.151.231:2053?path=/ws&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=twilight-frost-15b0.yigom67484.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=twilight-frost-15b0.yigom67484.workers.dev#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-        "host": "104.18.151.231",
+        "key": "vless://a3174fd7-cc06-4134-80ee-ebd585ca4739@elsa.netvia.ir:2053?alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&fp=chrome&host=neo.netvia.ir&mode=auto&path=%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F%2F&security=tls&sni=neo.netvia.ir&type=xhttp#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+        "host": "elsa.netvia.ir",
         "port": 2053,
-        "latency_ms": 8.5,
-        "first_seen": "2026-11-29T03:11:36Z"
-      },
-      {
-        "key": "vless://eaf76557-2219-4799-8171-d7020adfefd0@104.18.151.231:443?host=shiny-base-4d9a.mifolan4697928.workers.dev&path=%2Fws&security=tls&sni=shiny-base-4d9a.mifolan4697928.workers.dev&type=ws#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-        "host": "104.18.151.231",
-        "port": 443,
-        "latency_ms": 8.5,
-        "first_seen": "2026-11-29T03:11:36Z"
-      },
-      {
-        "key": "vless://eaf76557-2219-4799-8171-d7020adfefd0@104.18.151.231:443?security=tls&type=ws&path=%2Fws&host=workers.jijew83195.workers.dev&packetEncoding=xudp&sni=workers.jijew83195.workers.dev&fp=chrome&encryption=none#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-        "host": "104.18.151.231",
-        "port": 443,
-        "latency_ms": 8.5,
-        "first_seen": "2026-11-29T03:11:36Z"
-      },
-      {
-        "key": "vless://eaf76557-2219-4799-8171-d7020adfefd0@45.130.125.151:443?type=ws&security=tls&fp=chrome&host=fancy-mouse-6aff.wixit71180.workers.dev#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-        "host": "45.130.125.151",
-        "port": 443,
-        "latency_ms": 8.5,
-        "first_seen": "2026-11-29T03:11:36Z"
-      },
-      {
-        "key": "vless://eaf76557-2219-4799-8171-d7020adfefd0@104.18.151.231:443?headerType=none&host=steep-lake-615e.xeremed6978165.workers.dev&path=%2Fws&security=tls&sni=steep-lake-615e.xeremed6978165.workers.dev&type=ws&fp=ios#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-        "host": "104.18.151.231",
-        "port": 443,
-        "latency_ms": 8.6,
-        "first_seen": "2026-11-29T03:11:36Z"
+        "latency_ms": 1.9,
+        "first_seen": "2026-11-29T12:23:32Z"
       }
     ],
-    "total_working": 55,
-    "total": 55
+    "total_working": 1,
+    "total": 2
   },
   "poland": {
     "best": null,
@@ -217,202 +146,160 @@
   },
   "other_countries": {
     "Other": {
-      "best": "vless://2ea2719c-23e1-4cde-b192-c8652d55d9e5@cfnode-11ivy8.pages.dev:443?security=tls&type=ws&path=%2Fws&host=cfnode-11ivy8.pages.dev&packetEncoding=xudp&sni=cfnode-11ivy8.pages.dev&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D",
+      "best": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@162.159.254.201:443?&security=tls&fp=chrome&sni=freeceshi6.frii.site&type=ws&headerType=none&host=freeceshi6.frii.site&path=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D",
       "top10": [
         {
-          "key": "vless://2ea2719c-23e1-4cde-b192-c8652d55d9e5@cfnode-11ivy8.pages.dev:443?security=tls&type=ws&path=%2Fws&host=cfnode-11ivy8.pages.dev&packetEncoding=xudp&sni=cfnode-11ivy8.pages.dev&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D",
-          "host": "cfnode-11ivy8.pages.dev",
+          "key": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@162.159.254.201:443?&security=tls&fp=chrome&sni=freeceshi6.frii.site&type=ws&headerType=none&host=freeceshi6.frii.site&path=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D",
+          "host": "162.159.254.201",
           "port": 443,
-          "latency_ms": 8.2,
-          "first_seen": "2026-11-29T03:11:36Z"
+          "latency_ms": 1.5,
+          "first_seen": "2026-11-29T12:23:38Z"
         },
         {
-          "key": "vless://bf14dc50-e9f2-49fd-8642-620446edeafb@149.248.5.85:443?encryption=none&security=tls&sni=v9-eim.pages.dev&fp=chrome&type=ws&host=v9-eim.pages.dev&path=%2F&insecure=0#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D",
-          "host": "149.248.5.85",
+          "key": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@162.159.254.201:443?path=%2F%3F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=freeceshi6.frii.site&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D",
+          "host": "162.159.254.201",
           "port": 443,
-          "latency_ms": 8.2,
-          "first_seen": "2026-11-29T03:11:36Z"
+          "latency_ms": 1.5,
+          "first_seen": "2026-11-29T12:23:38Z"
         },
         {
-          "key": "vless://e58384f2-76ba-400b-ae0a-8271b4c9c310@188.114.98.0:443?mode=auto&path=%2Fapi%2Fv1%2Fstream&security=tls&encryption=none&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D&insecure=0&host=crm.dpdns.org&fp=unsafe&type=xhttp&allowInsecure=0&sni=crm.dpdns.org#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%5BBL%5D",
+          "key": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@188.114.98.0:443?alpn=http%2F1.1&host=freeceshi6.frii.site&insecure=0&path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&sni=freeceshi6.frii.site&type=ws&fp=ios#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D",
           "host": "188.114.98.0",
           "port": 443,
-          "latency_ms": 8.2,
-          "first_seen": "2026-11-29T03:11:36Z"
+          "latency_ms": 1.5,
+          "first_seen": "2026-11-29T12:23:38Z"
         },
         {
-          "key": "vless://afa524de-2b93-4be9-b846-6bc88d8a2ce1@172.64.88.98:443?&security=tls&alpn=http%2F1.1&sni=1v5Vp5jsQ611A5dsm.PAges.dEV&type=ws&headerType=&host=1v5Vp5jsQ611A5dsm.PAges.dEV&path=%2Fvl%2Ffbo164EXEqNcjQ9WdWcK%3Fed%3D2560fp%3Dchrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D",
-          "host": "172.64.88.98",
+          "key": "vless://48cfe81c-3f0b-457f-b740-fbbfc6f679aa@45.135.235.255:443?type=ws&security=tls&fp=chrome&host=worker3.jegakey970.workers.dev#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%5BBL%5D",
+          "host": "45.135.235.255",
           "port": 443,
-          "latency_ms": 8.3,
-          "first_seen": "2026-11-29T03:11:36Z"
+          "latency_ms": 1.5,
+          "first_seen": "2026-11-29T12:23:38Z"
         },
         {
-          "key": "vless://e324f793-580c-43b7-9d23-58119efbcc9d@8.6.112.0:443?type=ws&security=tls&fp=firefox&host=worker3.cexop17836.workers.dev#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D",
-          "host": "8.6.112.0",
+          "key": "vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.vmware.com:2087?sni=v7-e4v.pages.dev&type=ws&host=v7-e4v.pages.dev&path=%2Ffp%3Dchrome&security=tls#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B7%F0%9F%87%BA%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D",
+          "host": "www.vmware.com",
+          "port": 2087,
+          "latency_ms": 1.5,
+          "first_seen": "2026-11-29T12:23:38Z"
+        },
+        {
+          "key": "vless://85550ebf-fd43-42dd-9801-bda528fea2fc@www.speedtest.net:443?sni=wallweb5.pages.dev&type=ws&host=wallweb5.pages.dev&path=/fp=chrome&security=tls#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D",
+          "host": "www.speedtest.net",
           "port": 443,
-          "latency_ms": 8.3,
-          "first_seen": "2026-11-29T03:11:36Z"
+          "latency_ms": 1.5,
+          "first_seen": "2026-11-29T12:23:38Z"
         },
         {
-          "key": "vless://5c9e3f77-5bde-4732-af3c-6a5d3ecee37a@185.18.250.2:443?security=tls&type=ws&path=%2F&host=worker3.wewotes286.workers.dev&packetEncoding=xudp&sni=worker3.wewotes286.workers.dev&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%5BBL%5D",
-          "host": "185.18.250.2",
+          "key": "vless://85550ebf-fd43-42dd-9801-bda528fea2fc@www.speedtest.net:443?host=wallweb5.pages.dev&path=%2F&security=tls&sni=wallweb5.pages.dev&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B8%F0%9F%87%AA%20%7C%20%5BBL%5D",
+          "host": "www.speedtest.net",
           "port": 443,
-          "latency_ms": 8.3,
-          "first_seen": "2026-11-29T03:11:36Z"
+          "latency_ms": 1.5,
+          "first_seen": "2026-11-29T12:23:38Z"
         },
         {
-          "key": "vless://b9ede7a5-5b4b-4aee-ac37-2c307e587e47@courses.mftplus.qzz.io:2096?path=/eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0&security=tls&encryption=none&insecure=0&host=courses.mftplus.qzz.io&fp=chrome&type=ws&allowInsecure=0&sni=courses.mftplus.qzz.io#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D",
-          "host": "courses.mftplus.qzz.io",
-          "port": 2096,
-          "latency_ms": 8.3,
-          "first_seen": "2026-11-29T03:11:36Z"
-        },
-        {
-          "key": "vless://22424ee2-6fe3-42ca-9749-6d4c5a8acc82@104.20.19.236:443?security=tls&sni=tn1r.eu.cc&type=ws&host=tn1r.eu.cc&path=%2Fid-pusat&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D",
-          "host": "104.20.19.236",
+          "key": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@188.114.98.0:443?encryption=none&security=tls&sni=freeceshi6.frii.site&fp=ios&alpn=http%2F1.1&type=ws&host=freeceshi6.frii.site&path=%2Fproxyip%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D",
+          "host": "188.114.98.0",
           "port": 443,
-          "latency_ms": 8.3,
-          "first_seen": "2026-11-29T03:11:36Z"
+          "latency_ms": 1.5,
+          "first_seen": "2026-11-29T12:23:38Z"
         },
         {
-          "key": "vless://2ea2719c-23e1-4cde-b192-c8652d55d9e5@cfnode-11ivy8.pages.dev:443?sni=cfnode-11ivy8.pages.dev&type=ws&host=cfnode-11ivy8.pages.dev&path=/fp=chrome&security=tls#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D",
-          "host": "cfnode-11ivy8.pages.dev",
+          "key": "vless://0e0582c8-4a9a-48eb-b877-b463a6ec38f1@saas.sin.fan:443?encryption=none&security=tls&sni=realistic-artist-settled-ladder.trycloudflare.com&type=ws&host=realistic-artist-settled-ladder.trycloudflare.com&path=%2Fvl-0e0582c8&allowInsecure=0&insecure=0#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B0%F0%9F%87%B7%20%7C%20%5BBL%5D",
+          "host": "saas.sin.fan",
           "port": 443,
-          "latency_ms": 8.3,
-          "first_seen": "2026-11-29T03:11:36Z"
+          "latency_ms": 1.5,
+          "first_seen": "2026-11-29T12:23:38Z"
         },
         {
-          "key": "vless://2ea2719c-23e1-4cde-b192-c8652d55d9e5@cfnode-11ivy8.pages.dev:443?type=ws&security=tls&path=/fp=chrome&sni=cfnode-11ivy8.pages.dev#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D",
-          "host": "cfnode-11ivy8.pages.dev",
-          "port": 443,
-          "latency_ms": 8.3,
-          "first_seen": "2026-11-29T03:11:36Z"
+          "key": "vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@172.64.154.113:8443?path=%2Fproxyip%3DProxyIP.JP.CMLiussss.netfp%3Dchrome%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=freeceshi6.frii.site&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B7%F0%9F%87%BA%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D",
+          "host": "172.64.154.113",
+          "port": 8443,
+          "latency_ms": 1.6,
+          "first_seen": "2026-11-29T12:23:38Z"
         }
       ],
-      "total_working": 1790,
-      "total": 1801,
+      "total_working": 256,
+      "total": 258,
       "flag": "🌍"
     },
-    "Canada": {
-      "best": "vless://817b61c8-9bf0-4365-8a52-e43dfad274a6@shin-ra.ccwu.cc:443?host=shin-ra.ccwu.cc&path=%2F&security=tls&sni=shin-ra.ccwu.cc&type=ws#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D",
+    "Austria": {
+      "best": "vless://963A4918-A630-29DA-A873-093CDF8AD784@ancient-haze-d203.vpnetwork3567.workers.dev:443?security=tls&type=ws&path=%2F&host=ancient-haze-d203.vpnetwork3567.workers.dev&packetEncoding=xudp&alpn=http%2F1.1&sni=ancient-haze-d203.vpnetwork3567.workers.dev&fp=chrome&encryption=none#%F0%9F%87%A6%F0%9F%87%B9%20Austria%2C%20Vienna%20%28Liesing%29%20%7C%20%5BBL%5D",
       "top10": [
         {
-          "key": "vless://817b61c8-9bf0-4365-8a52-e43dfad274a6@shin-ra.ccwu.cc:443?host=shin-ra.ccwu.cc&path=%2F&security=tls&sni=shin-ra.ccwu.cc&type=ws#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D",
-          "host": "shin-ra.ccwu.cc",
+          "key": "vless://963A4918-A630-29DA-A873-093CDF8AD784@ancient-haze-d203.vpnetwork3567.workers.dev:443?security=tls&type=ws&path=%2F&host=ancient-haze-d203.vpnetwork3567.workers.dev&packetEncoding=xudp&alpn=http%2F1.1&sni=ancient-haze-d203.vpnetwork3567.workers.dev&fp=chrome&encryption=none#%F0%9F%87%A6%F0%9F%87%B9%20Austria%2C%20Vienna%20%28Liesing%29%20%7C%20%5BBL%5D",
+          "host": "ancient-haze-d203.vpnetwork3567.workers.dev",
           "port": 443,
-          "latency_ms": 8.2,
-          "first_seen": "2026-11-29T03:11:41Z"
+          "latency_ms": 1.6,
+          "first_seen": "2026-11-29T12:23:38Z"
         },
         {
-          "key": "vless://2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac@web-tomcat.pages.dev:443?type=ws&security=tls&fp=chrome&host=web-tomcat.pages.dev&packet-encoding=xudp#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D",
-          "host": "web-tomcat.pages.dev",
+          "key": "vless://963A4918-A630-29DA-A873-093CDF8AD784@ancient-haze-d203.vpnetwork3567.workers.dev:443?type=ws&security=tls&fp=chrome&host=ancient-haze-d203.vpnetwork3567.workers.dev#%F0%9F%87%A6%F0%9F%87%B9%20Austria%2C%20Vienna%20%28Liesing%29%20%7C%20%5BBL%5D",
+          "host": "ancient-haze-d203.vpnetwork3567.workers.dev",
           "port": 443,
-          "latency_ms": 8.6,
-          "first_seen": "2026-11-29T03:11:41Z"
+          "latency_ms": 1.6,
+          "first_seen": "2026-11-29T12:23:38Z"
         },
         {
-          "key": "vless://2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac@web-tomcat.pages.dev:443?fp=chrome&path=%2F&security=tls&sni=web-tomcat.pages.dev&type=ws#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D",
-          "host": "web-tomcat.pages.dev",
+          "key": "vless://963A4918-A630-29DA-A873-093CDF8AD784@ancient-haze-d203.vpnetwork3567.workers.dev:443?type=ws&security=tls&path=/&sni=ancient-haze-d203.vpnetwork3567.workers.dev#%F0%9F%87%A6%F0%9F%87%B9%20Austria%2C%20Vienna%20%28Liesing%29%20%7C%20%5BBL%5D",
+          "host": "ancient-haze-d203.vpnetwork3567.workers.dev",
           "port": 443,
-          "latency_ms": 8.6,
-          "first_seen": "2026-11-29T03:11:41Z"
+          "latency_ms": 1.6,
+          "first_seen": "2026-11-29T12:23:38Z"
         },
         {
-          "key": "vless://2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac@172.66.44.133:443?security=tls&type=ws&path=/&host=web-tomcat.pages.dev&packetEncoding=xudp&sni=web-tomcat.pages.dev&fp=chrome#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D",
-          "host": "172.66.44.133",
+          "key": "vless://963A4918-A630-29DA-A873-093CDF8AD784@104.21.44.113:443?security=tls&sni=ancient-haze-d203.vpnetwork3567.workers.dev&type=ws&host=ancient-haze-d203.vpnetwork3567.workers.dev&path=%2F&alpn=http%2F1.1&allowInsecure=0#%F0%9F%87%A6%F0%9F%87%B9%20Austria%2C%20Vienna%20%28Liesing%29%20%7C%20%5BBL%5D",
+          "host": "104.21.44.113",
           "port": 443,
-          "latency_ms": 8.7,
-          "first_seen": "2026-11-29T03:11:41Z"
+          "latency_ms": 1.7,
+          "first_seen": "2026-11-29T12:23:38Z"
         },
         {
-          "key": "vless://817b61c8-9bf0-4365-8a52-e43dfad274a6@shin-ra.ccwu.cc:443?type=ws&security=tls&fp=chrome&sni=shin-ra.ccwu.cc&host=shin-ra.ccwu.cc#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D",
-          "host": "shin-ra.ccwu.cc",
+          "key": "vless://963A4918-A630-29DA-A873-093CDF8AD784@ancient-haze-d203.vpnetwork3567.workers.dev:443?encryption=none&type=ws&security=tls&sni=ancient-haze-d203.vpnetwork3567.workers.dev&alpn=http%2F1.1&host=ancient-haze-d203.vpnetwork3567.workers.dev&path=%2F#%F0%9F%87%A6%F0%9F%87%B9%20Austria%2C%20Vienna%20%28Liesing%29%20%7C%20%5BBL%5D",
+          "host": "ancient-haze-d203.vpnetwork3567.workers.dev",
           "port": 443,
-          "latency_ms": 8.7,
-          "first_seen": "2026-11-29T03:11:41Z"
-        },
-        {
-          "key": "vless://2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac@172.66.47.123:443?fp=chrome&host=web-tomcat.pages.dev&path=%2F&security=tls&sni=web-tomcat.pages.dev&type=ws#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D",
-          "host": "172.66.47.123",
-          "port": 443,
-          "latency_ms": 8.8,
-          "first_seen": "2026-11-29T03:11:41Z"
-        },
-        {
-          "key": "vless://e6de38f0-9355-4a86-ac71-078919253448@meno-vmrb.mobi-h9b3uq.workers.dev:443?path=/stream/DEVCOP/078919253448?ed=2048&security=tls&encryption=none&insecure=0&host=meno-vmrb.mobi-h9b3uq.workers.dev&fp=ios&type=ws&allowInsecure=0&sni=meno-vmrb.mobi-h9b3uq.workers.dev#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D",
-          "host": "meno-vmrb.mobi-h9b3uq.workers.dev",
-          "port": 443,
-          "latency_ms": 8.8,
-          "first_seen": "2026-11-29T03:11:41Z"
-        },
-        {
-          "key": "vless://2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac@web-tomcat.pages.dev:443?type=ws&security=tls&fp=chrome#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D",
-          "host": "web-tomcat.pages.dev",
-          "port": 443,
-          "latency_ms": 8.8,
-          "first_seen": "2026-11-29T03:11:41Z"
-        },
-        {
-          "key": "vless://2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac@web-tomcat.pages.dev:443?&security=tls&fp=chrome&sni=web-tomcat.pages.dev&type=ws&headerType=none&host=web-tomcat.pages.dev&path=%2F#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D",
-          "host": "web-tomcat.pages.dev",
-          "port": 443,
-          "latency_ms": 9.0,
-          "first_seen": "2026-11-29T03:11:41Z"
-        },
-        {
-          "key": "vless://d027b485-4e11-4485-9d0f-2ef1f1129eff@172.67.219.189:443?&security=tls&fp=chrome&sni=cdn4.salamfox.ir&type=ws&headerType=none&host=cdn4.salamfox.ir&path=%2Fd027b485-4e11-4485-9d0f-2ef1f1129eff#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Vancouver%20%7C%20%5BBL%5D",
-          "host": "172.67.219.189",
-          "port": 443,
-          "latency_ms": 9.2,
-          "first_seen": "2026-11-29T03:11:41Z"
+          "latency_ms": 1.8,
+          "first_seen": "2026-11-29T12:23:38Z"
         }
       ],
-      "total_working": 14,
-      "total": 14,
-      "flag": "🇨🇦"
+      "total_working": 5,
+      "total": 5,
+      "flag": "🇦🇹"
     },
     "France": {
-      "best": "vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.159.247.2:443?security=tls&type=ws&path=%2F&host=d1aedflfr97jes.cloudfront.net&sni=d1aedflfr97jes.cloudfront.net&fp=chrome&alpn=http%2F1.1&encryption=none#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+      "best": "vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.159.247.2:443?security=tls&type=ws&path=%2F&host=d1aedflfr97jes.cloudfront.net&sni=d1aedflfr97jes.cloudfront.net&fp=firefox&alpn=http%2F1.1&encryption=none#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
       "top10": [
-        {
-          "key": "vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.159.247.2:443?security=tls&type=ws&path=%2F&host=d1aedflfr97jes.cloudfront.net&sni=d1aedflfr97jes.cloudfront.net&fp=chrome&alpn=http%2F1.1&encryption=none#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "108.159.247.2",
-          "port": 443,
-          "latency_ms": 35.8,
-          "first_seen": "2026-11-29T03:11:41Z"
-        },
-        {
-          "key": "vless://8caaf347-1957-4466-aba4-4722b7c0b288@108.159.247.3:443?encryption=none&type=ws&security=tls&sni=djzrntowvoo42.cloudfront.net&fp=chrome&alpn=http%2F1.1&path=%2F&host=djzrntowvoo42.cloudfront.net#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "108.159.247.3",
-          "port": 443,
-          "latency_ms": 35.9,
-          "first_seen": "2026-11-29T03:11:41Z"
-        },
         {
           "key": "vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.159.247.2:443?security=tls&type=ws&path=%2F&host=d1aedflfr97jes.cloudfront.net&sni=d1aedflfr97jes.cloudfront.net&fp=firefox&alpn=http%2F1.1&encryption=none#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
           "host": "108.159.247.2",
           "port": 443,
-          "latency_ms": 40.2,
-          "first_seen": "2026-11-29T03:11:41Z"
+          "latency_ms": 50.2,
+          "first_seen": "2026-11-29T12:23:38Z"
+        },
+        {
+          "key": "vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.159.247.2:443?security=tls&type=ws&path=%2F&host=d1aedflfr97jes.cloudfront.net&sni=d1aedflfr97jes.cloudfront.net&fp=chrome&alpn=http%2F1.1&encryption=none#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "108.159.247.2",
+          "port": 443,
+          "latency_ms": 50.5,
+          "first_seen": "2026-11-29T12:23:38Z"
+        },
+        {
+          "key": "vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.158.198.2:443?type=ws&security=tls&sni=dkfsoyk9ju2as.cloudfront.net&alpn=http%2F1.1&path=%2F&host=dkfsoyk9ju2as.cloudfront.net#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "108.158.198.2",
+          "port": 443,
+          "latency_ms": 166.9,
+          "first_seen": "2026-11-29T12:23:38Z"
         },
         {
           "key": "vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.158.198.2:443?security=tls&type=ws&path=%2F&host=dkfsoyk9ju2as.cloudfront.net&sni=dkfsoyk9ju2as.cloudfront.net&fp=chrome&alpn=http%2F1.1&encryption=none#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
           "host": "108.158.198.2",
           "port": 443,
-          "latency_ms": 151.5,
-          "first_seen": "2026-11-29T03:11:41Z"
-        },
-        {
-          "key": "vless://8caaf347-1957-4466-aba4-4722b7c0b288@108.158.198.3:443?encryption=none&type=ws&security=tls&sni=dkfsoyk9ju2as.cloudfront.net&fp=chrome&alpn=http%2F1.1&path=%2F&host=dkfsoyk9ju2as.cloudfront.net#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "108.158.198.3",
-          "port": 443,
-          "latency_ms": 152.7,
-          "first_seen": "2026-11-29T03:11:41Z"
+          "latency_ms": 168.0,
+          "first_seen": "2026-11-29T12:23:38Z"
         }
       ],
-      "total_working": 5,
-      "total": 5,
+      "total_working": 4,
+      "total": 4,
       "flag": "🇫🇷"
     },
     "Hong Kong": {
@@ -422,29 +309,29 @@
           "key": "vless://a76b07ff-6fde-48d3-9c00-17a17ec3850d@free.fugui.lol:54075?type=tcp&encryption=none&host=&path=&headerType=none&quicSecurity=none&serviceName=&security=reality&flow=xtls-rprx-vision&fp=ios&insecure=0&pcs=&sni=swdist.apple.com&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
           "host": "free.fugui.lol",
           "port": 54075,
-          "latency_ms": 145.5,
-          "first_seen": "2026-11-29T03:11:41Z"
+          "latency_ms": 136.0,
+          "first_seen": "2026-11-29T12:23:38Z"
         },
         {
           "key": "vless://36edddde-95f7-4f30-966e-6c19c737ef55@free.fugui.lol:54075?type=tcp&security=reality&flow=xtls-rprx-vision&fp=ios&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&sni=swdist.apple.com&quicSecurity=none#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
           "host": "free.fugui.lol",
           "port": 54075,
-          "latency_ms": 145.8,
-          "first_seen": "2026-11-29T03:11:41Z"
-        },
-        {
-          "key": "vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?security=reality&flow=xtls-rprx-vision&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&fp=chrome&packet-encoding=xudp&sni=swdist.apple.com&type=tcp&headerType=none&host=swdist.apple.com&path=/#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "free.fugui.lol",
-          "port": 54075,
-          "latency_ms": 146.1,
-          "first_seen": "2026-11-29T03:11:41Z"
+          "latency_ms": 136.0,
+          "first_seen": "2026-11-29T12:23:38Z"
         },
         {
           "key": "vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?&security=reality&flow=xtls-rprx-vision&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&fp=ios&packet-encoding=xudp&sni=swdist.apple.com&type=tcp&headerType=none&host=swdist.apple.com&path=%2F#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
           "host": "free.fugui.lol",
           "port": 54075,
-          "latency_ms": 151.4,
-          "first_seen": "2026-11-29T03:11:41Z"
+          "latency_ms": 136.2,
+          "first_seen": "2026-11-29T12:23:38Z"
+        },
+        {
+          "key": "vless://1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9@free.fugui.lol:54075?security=reality&flow=xtls-rprx-vision&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&fp=chrome&packet-encoding=xudp&sni=swdist.apple.com&type=tcp&headerType=none&host=swdist.apple.com&path=/#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "free.fugui.lol",
+          "port": 54075,
+          "latency_ms": 136.3,
+          "first_seen": "2026-11-29T12:23:38Z"
         }
       ],
       "total_working": 4,
@@ -452,268 +339,269 @@
       "flag": "🇭🇰"
     },
     "Japan": {
-      "best": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.111.202:443?security=tls&type=ws&path=/tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&sni=jp3.yohototo.top&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+      "best": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.34.106:443?security=tls&sni=jp3.yohototo.top&type=ws&host=jp3.yohototo.top&path=tyxyws&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
       "top10": [
         {
-          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.111.202:443?security=tls&type=ws&path=/tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&sni=jp3.yohototo.top&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "104.16.111.202",
+          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.34.106:443?security=tls&sni=jp3.yohototo.top&type=ws&host=jp3.yohototo.top&path=tyxyws&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "104.21.34.106",
           "port": 443,
-          "latency_ms": 8.5,
-          "first_seen": "2026-11-29T03:11:41Z"
+          "latency_ms": 1.6,
+          "first_seen": "2026-11-29T12:23:38Z"
         },
         {
-          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.67.217.240:443?fp=ios&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "172.67.217.240",
-          "port": 443,
-          "latency_ms": 8.5,
-          "first_seen": "2026-11-29T03:11:41Z"
-        },
-        {
-          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.22:443?security=tls&type=ws&path=%2Ftyxyws&host=jp3.yohototo.top&packetEncoding=xudp&sni=jp3.yohototo.top&fp=android#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "104.16.10.22",
-          "port": 443,
-          "latency_ms": 8.6,
-          "first_seen": "2026-11-29T03:11:41Z"
-        },
-        {
-          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.17.50.227:443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws&fp=android#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "104.17.50.227",
-          "port": 443,
-          "latency_ms": 8.6,
-          "first_seen": "2026-11-29T03:11:41Z"
-        },
-        {
-          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.33.59:443?security=tls&type=ws&path=%2Ftyxyws&host=jp3.yohototo.top&packetEncoding=xudp&sni=jp3.yohototo.top&fp=android#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "104.21.33.59",
-          "port": 443,
-          "latency_ms": 8.7,
-          "first_seen": "2026-11-29T03:11:41Z"
-        },
-        {
-          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.64.190.13:443?encryption=none&security=tls&type=ws&path=/tyxyws&host=jp3.yohototo.top&sni=jp3.yohototo.top&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "172.64.190.13",
-          "port": 443,
-          "latency_ms": 8.7,
-          "first_seen": "2026-11-29T03:11:41Z"
-        },
-        {
-          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.67.156.147:443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%5BBL%5D",
-          "host": "172.67.156.147",
-          "port": 443,
-          "latency_ms": 8.8,
-          "first_seen": "2026-11-29T03:11:41Z"
-        },
-        {
-          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.185:443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws&fp=ios#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "104.16.10.185",
-          "port": 443,
-          "latency_ms": 8.9,
-          "first_seen": "2026-11-29T03:11:41Z"
-        },
-        {
-          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.0.1:443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws&fp=qq#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "104.16.0.1",
-          "port": 443,
-          "latency_ms": 9.1,
-          "first_seen": "2026-11-29T03:11:41Z"
-        },
-        {
-          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@162.159.254.3:443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws&fp=qq#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@162.159.254.3:443?fp=chrome&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
           "host": "162.159.254.3",
           "port": 443,
-          "latency_ms": 9.1,
-          "first_seen": "2026-11-29T03:11:41Z"
+          "latency_ms": 1.6,
+          "first_seen": "2026-11-29T12:23:38Z"
+        },
+        {
+          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.97.6:443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "188.114.97.6",
+          "port": 443,
+          "latency_ms": 1.6,
+          "first_seen": "2026-11-29T12:23:38Z"
+        },
+        {
+          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.111.102:443?fp=ios&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "104.16.111.102",
+          "port": 443,
+          "latency_ms": 1.8,
+          "first_seen": "2026-11-29T12:23:38Z"
+        },
+        {
+          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.19.48.107:443?fp=chrome&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "104.19.48.107",
+          "port": 443,
+          "latency_ms": 1.8,
+          "first_seen": "2026-11-29T12:23:38Z"
+        },
+        {
+          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.19.33.237:443?security=tls&sni=jp3.yohototo.top&type=ws&headerType=&host=jp3.yohototo.top&path=%2Ftyxyws&fp=android#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "104.19.33.237",
+          "port": 443,
+          "latency_ms": 1.9,
+          "first_seen": "2026-11-29T12:23:38Z"
+        },
+        {
+          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.97.6:443?alpn=http%2F1.1&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%5BBL%5D",
+          "host": "188.114.97.6",
+          "port": 443,
+          "latency_ms": 2.1,
+          "first_seen": "2026-11-29T12:23:38Z"
+        },
+        {
+          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.48:443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "104.16.10.48",
+          "port": 443,
+          "latency_ms": 2.1,
+          "first_seen": "2026-11-29T12:23:38Z"
+        },
+        {
+          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.56:443?security=tls&type=ws&path=/tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&sni=jp3.yohototo.top&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "104.16.10.56",
+          "port": 443,
+          "latency_ms": 2.1,
+          "first_seen": "2026-11-29T12:23:38Z"
+        },
+        {
+          "key": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.9:443?security=tls&type=ws&path=/tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&sni=jp3.yohototo.top&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "104.16.10.9",
+          "port": 443,
+          "latency_ms": 2.2,
+          "first_seen": "2026-11-29T12:23:38Z"
         }
       ],
-      "total_working": 19,
-      "total": 19,
+      "total_working": 12,
+      "total": 13,
       "flag": "🇯🇵"
     },
     "Luxembourg": {
-      "best": "vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@5.252.26.141:443?flow=xtls-rprx-vision&security=reality&sni=wargaming.net&fp=firefox&pbk=HuZZ87NzDQOGG3y3uvvEI-CVssXarfLE1x52DR2gNDU&sid=47627d90f0ae48eb#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%2C%20Bettembourg%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+      "best": "vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@lu3-pool-rw.hpdata.click:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=wargaming.net&fp=firefox&pbk=HuZZ87NzDQOGG3y3uvvEI-CVssXarfLE1x52DR2gNDU&sid=47627d90f0ae48eb&type=tcp&headerType=none#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%2C%20Bettembourg%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
       "top10": [
         {
-          "key": "vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@5.252.26.141:443?flow=xtls-rprx-vision&security=reality&sni=wargaming.net&fp=firefox&pbk=HuZZ87NzDQOGG3y3uvvEI-CVssXarfLE1x52DR2gNDU&sid=47627d90f0ae48eb#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%2C%20Bettembourg%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "5.252.26.141",
+          "key": "vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@lu3-pool-rw.hpdata.click:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=wargaming.net&fp=firefox&pbk=HuZZ87NzDQOGG3y3uvvEI-CVssXarfLE1x52DR2gNDU&sid=47627d90f0ae48eb&type=tcp&headerType=none#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%2C%20Bettembourg%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "lu3-pool-rw.hpdata.click",
           "port": 443,
-          "latency_ms": 140.4,
-          "first_seen": "2026-11-29T03:11:42Z"
+          "latency_ms": 160.0,
+          "first_seen": "2026-11-29T12:23:44Z"
         }
       ],
       "total_working": 1,
       "total": 1,
       "flag": "🇱🇺"
     },
-    "Singapore": {
-      "best": "vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@141.193.213.21:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=firefox&type=ws&host=matrix.learnpodedu.com&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+    "Romania": {
+      "best": "vless://6345ee32-7b62-4584-902d-07cfe588a02e@air-ro-cdn.velona.click:443?type=xhttp&headerType=none&security=tls&encryption=none&sni=air-ro-cdn.velona.click&fp=firefox&alpn=h2%2Chttp%2F1.1&path=%2F-Am6ZebeQs9wFGCRtEbRorhaZHW5Yujf%2F&host=air-ro-cdn.velona.click&mode=packet-up#%F0%9F%87%B7%F0%9F%87%B4%20Romania%2C%20Bucharest%20%7C%20%5BBL%5D",
       "top10": [
         {
-          "key": "vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@141.193.213.21:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=firefox&type=ws&host=matrix.learnpodedu.com&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "141.193.213.21",
-          "port": 8443,
-          "latency_ms": 8.6,
-          "first_seen": "2026-11-29T03:11:42Z"
-        },
+          "key": "vless://6345ee32-7b62-4584-902d-07cfe588a02e@air-ro-cdn.velona.click:443?type=xhttp&headerType=none&security=tls&encryption=none&sni=air-ro-cdn.velona.click&fp=firefox&alpn=h2%2Chttp%2F1.1&path=%2F-Am6ZebeQs9wFGCRtEbRorhaZHW5Yujf%2F&host=air-ro-cdn.velona.click&mode=packet-up#%F0%9F%87%B7%F0%9F%87%B4%20Romania%2C%20Bucharest%20%7C%20%5BBL%5D",
+          "host": "air-ro-cdn.velona.click",
+          "port": 443,
+          "latency_ms": 1.6,
+          "first_seen": "2026-11-29T12:23:44Z"
+        }
+      ],
+      "total_working": 1,
+      "total": 1,
+      "flag": "🇷🇴"
+    },
+    "Singapore": {
+      "best": "vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@news.zoom.us:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=chrome&type=ws&host=matrix.learnpodedu.com&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+      "top10": [
         {
-          "key": "vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@141.193.213.21:8443?type=ws&path=%252F&host=matrix.learnpodedu.com&security=tls&sni=matrix.learnpodedu.com&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "141.193.213.21",
-          "port": 8443,
-          "latency_ms": 8.6,
-          "first_seen": "2026-11-29T03:11:42Z"
-        },
-        {
-          "key": "vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@news.zoom.us:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=edge&type=ws&host=matrix.learnpodedu.com&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "key": "vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@news.zoom.us:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=chrome&type=ws&host=matrix.learnpodedu.com&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
           "host": "news.zoom.us",
           "port": 8443,
-          "latency_ms": 8.6,
-          "first_seen": "2026-11-29T03:11:42Z"
+          "latency_ms": 1.6,
+          "first_seen": "2026-11-29T12:23:44Z"
+        },
+        {
+          "key": "vless://92bc7ca2-cc42-4894-aea9-a0c3907b2dd6@cloudflare.19931110.xyz:443?encryption=none&host=audit-opt-roommate-trademarks.trycloudflare.com&path=%2Fvl-92bc7ca2&security=tls&sni=audit-opt-roommate-trademarks.trycloudflare.com&type=ws&allowInsecure=0&insecure=0#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "cloudflare.19931110.xyz",
+          "port": 443,
+          "latency_ms": 1.6,
+          "first_seen": "2026-11-29T12:23:44Z"
         },
         {
           "key": "vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@141.193.213.20:8443?type=ws&path=%2F&host=matrix.learnpodedu.com&security=tls&sni=matrix.learnpodedu.com&fp=edge&allowInsecure=0&insecure=0#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
           "host": "141.193.213.20",
           "port": 8443,
-          "latency_ms": 8.7,
-          "first_seen": "2026-11-29T03:11:42Z"
-        },
-        {
-          "key": "vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@141.193.213.20:8443?security=tls&type=ws&sni=matrix.learnpodedu.com&path=%2F&host=matrix.learnpodedu.com&fp=chrome&alpn=h3#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "141.193.213.20",
-          "port": 8443,
-          "latency_ms": 8.8,
-          "first_seen": "2026-11-29T03:11:42Z"
-        },
-        {
-          "key": "vless://7967bf59-57e3-4cde-9898-527b0fe60022@141.193.213.20:8443?security=tls&type=ws&path=%2Fdula&host=speed.dulacloud.store&packetEncoding=xudp&sni=speed.dulacloud.store&fp=ios#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Somapah%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "141.193.213.20",
-          "port": 8443,
-          "latency_ms": 8.8,
-          "first_seen": "2026-11-29T03:11:42Z"
-        },
-        {
-          "key": "vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@news.zoom.us:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=chrome&type=ws&host=matrix.learnpodedu.com&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "news.zoom.us",
-          "port": 8443,
-          "latency_ms": 8.8,
-          "first_seen": "2026-11-29T03:11:42Z"
-        },
-        {
-          "key": "vless://1acec266-04ee-4769-b96b-402358531dcb@104.17.70.206:8443?encryption=none&fp=firefox&host=highspeed.sahanwickramasinghe.com&security=tls&sni=highspeed.sahanwickramasinghe.com&type=ws#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "104.17.70.206",
-          "port": 8443,
-          "latency_ms": 8.9,
-          "first_seen": "2026-11-29T03:11:42Z"
-        },
-        {
-          "key": "vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@141.193.213.21:8443?security=tls&type=ws&path=%2F&host=matrix.learnpodedu.com&sni=matrix.learnpodedu.com&fp=chrome&encryption=none#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "141.193.213.21",
-          "port": 8443,
-          "latency_ms": 8.9,
-          "first_seen": "2026-11-29T03:11:42Z"
+          "latency_ms": 1.7,
+          "first_seen": "2026-11-29T12:23:44Z"
         },
         {
           "key": "vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@news.zoom.us:8443?type=ws&path=%252F&host=matrix.learnpodedu.com&security=tls&sni=matrix.learnpodedu.com&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
           "host": "news.zoom.us",
           "port": 8443,
-          "latency_ms": 8.9,
-          "first_seen": "2026-11-29T03:11:42Z"
+          "latency_ms": 1.7,
+          "first_seen": "2026-11-29T12:23:44Z"
+        },
+        {
+          "key": "vless://92bc7ca2-cc42-4894-aea9-a0c3907b2dd6@cloudflare.19931110.xyz:443?security=tls&type=ws&path=%2Fvl-92bc7ca2&host=audit-opt-roommate-trademarks.trycloudflare.com&packetEncoding=xudp&sni=audit-opt-roommate-trademarks.trycloudflare.com&fp=chrome&encryption=none#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "cloudflare.19931110.xyz",
+          "port": 443,
+          "latency_ms": 1.7,
+          "first_seen": "2026-11-29T12:23:44Z"
+        },
+        {
+          "key": "vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@141.193.213.21:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=firefox&type=ws&host=matrix.learnpodedu.com&packetEncoding=xudp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "141.193.213.21",
+          "port": 8443,
+          "latency_ms": 1.8,
+          "first_seen": "2026-11-29T12:23:44Z"
+        },
+        {
+          "key": "vless://1acec266-04ee-4769-b96b-402358531dcb@172.66.40.229:8443?encryption=none&fp=firefox&host=highspeed.sahanwickramasinghe.com&security=tls&sni=highspeed.sahanwickramasinghe.com&type=ws#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "172.66.40.229",
+          "port": 8443,
+          "latency_ms": 2.0,
+          "first_seen": "2026-11-29T12:23:44Z"
+        },
+        {
+          "key": "vless://7967bf59-57e3-4cde-9898-527b0fe60022@141.193.213.20:8443?&security=tls&fp=chrome&sni=speed.dulacloud.store&type=ws&headerType=none&host=speed.dulacloud.store&path=%2Fdula#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Somapah%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "141.193.213.20",
+          "port": 8443,
+          "latency_ms": 2.0,
+          "first_seen": "2026-11-29T12:23:44Z"
+        },
+        {
+          "key": "vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@141.193.213.21:8443?security=tls&type=ws&path=%2F&host=matrix.learnpodedu.com&sni=matrix.learnpodedu.com&fp=chrome&encryption=none#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%5BBL%5D",
+          "host": "141.193.213.21",
+          "port": 8443,
+          "latency_ms": 2.2,
+          "first_seen": "2026-11-29T12:23:44Z"
+        },
+        {
+          "key": "vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@141.193.213.20:8443?security=tls&type=ws&sni=matrix.learnpodedu.com&path=%2F&host=matrix.learnpodedu.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Outram%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "141.193.213.20",
+          "port": 8443,
+          "latency_ms": 2.2,
+          "first_seen": "2026-11-29T12:23:44Z"
         }
       ],
-      "total_working": 20,
-      "total": 22,
+      "total_working": 18,
+      "total": 19,
       "flag": "🇸🇬"
     },
     "Spain": {
-      "best": "vless://4201786b-d99b-4147-a5f0-20d47acddb81@38917fx.es9.h1clayd.click:443?security=reality&type=xhttp&packetEncoding=xudp&sni=38917fx.es9.h1clayd.click&sid=d5501b156391e01d&pbk=4mgkA2kT_Im0rkGi-fVSUU5CyF5xvMVcjA6MXBSEDAA&mode=auto&fp=random#%F0%9F%87%AA%F0%9F%87%B8%20Spain%2C%20Madrid%20%28Chamart%C3%ADn%29%20%7C%20%5BBL%5D",
+      "best": "vless://4201786b-d99b-4147-a5f0-20d47acddb81@38917fx.es9.h1clayd.click:443?type=xhttp&security=reality&fp=ios&pbk=4mgkA2kT_Im0rkGi-fVSUU5CyF5xvMVcjA6MXBSEDAA&sid=d5501b156391e01d&sni=38917fx.es9.h1clayd.click&mode=auto#%F0%9F%87%AA%F0%9F%87%B8%20Spain%2C%20Madrid%20%28Chamart%C3%ADn%29%20%7C%20%5BBL%5D",
       "top10": [
         {
-          "key": "vless://4201786b-d99b-4147-a5f0-20d47acddb81@38917fx.es9.h1clayd.click:443?security=reality&type=xhttp&packetEncoding=xudp&sni=38917fx.es9.h1clayd.click&sid=d5501b156391e01d&pbk=4mgkA2kT_Im0rkGi-fVSUU5CyF5xvMVcjA6MXBSEDAA&mode=auto&fp=random#%F0%9F%87%AA%F0%9F%87%B8%20Spain%2C%20Madrid%20%28Chamart%C3%ADn%29%20%7C%20%5BBL%5D",
+          "key": "vless://4201786b-d99b-4147-a5f0-20d47acddb81@38917fx.es9.h1clayd.click:443?type=xhttp&security=reality&fp=ios&pbk=4mgkA2kT_Im0rkGi-fVSUU5CyF5xvMVcjA6MXBSEDAA&sid=d5501b156391e01d&sni=38917fx.es9.h1clayd.click&mode=auto#%F0%9F%87%AA%F0%9F%87%B8%20Spain%2C%20Madrid%20%28Chamart%C3%ADn%29%20%7C%20%5BBL%5D",
           "host": "38917fx.es9.h1clayd.click",
           "port": 443,
-          "latency_ms": 160.6,
-          "first_seen": "2026-11-29T03:11:43Z"
+          "latency_ms": 175.5,
+          "first_seen": "2026-11-29T12:23:45Z"
         },
         {
-          "key": "vless://4201786b-d99b-4147-a5f0-20d47acddb81@38917fx.es9.h1clayd.click:443?security=reality&type=xhttp&packetEncoding=xudp&sni=38917fx.es9.h1clayd.click&sid=d5501b156391e01d&pbk=4mgkA2kT_Im0rkGi-fVSUU5CyF5xvMVcjA6MXBSEDAA&mode=auto&fp=safari#%F0%9F%87%AA%F0%9F%87%B8%20Spain%2C%20Madrid%20%28Chamart%C3%ADn%29%20%7C%20%5BBL%5D",
-          "host": "38917fx.es9.h1clayd.click",
+          "key": "vless://4201786b-d99b-4147-a5f0-20d47acddb81@b3cd32g.es9.h1clayd.click:443?type=grpc&security=reality&fp=random&pbk=7efBhLzPwoTtEC1GlukCdiTllobUfa2_XuAKNSLJx30&sid=e7cffac9f8cfb434&sni=b3cd32g.es9.h1clayd.click#%F0%9F%87%AA%F0%9F%87%B8%20Spain%2C%20Madrid%20%28Chamart%C3%ADn%29%20%7C%20%5BBL%5D",
+          "host": "b3cd32g.es9.h1clayd.click",
           "port": 443,
-          "latency_ms": 161.0,
-          "first_seen": "2026-11-29T03:11:43Z"
+          "latency_ms": 185.1,
+          "first_seen": "2026-11-29T12:23:45Z"
+        }
+      ],
+      "total_working": 2,
+      "total": 3,
+      "flag": "🇪🇸"
+    },
+    "Turkey": {
+      "best": "vless://704dfa87-26d2-4535-acb9-348a71c453bb@v1.nimbaha13.ir:8880?type=ws&path=%2Fdcfrtt&host=v1.nimbaha13.ir&sni=v1.nimbaha13.ir#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+      "top10": [
+        {
+          "key": "vless://704dfa87-26d2-4535-acb9-348a71c453bb@v1.nimbaha13.ir:8880?type=ws&path=%2Fdcfrtt&host=v1.nimbaha13.ir&sni=v1.nimbaha13.ir#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "v1.nimbaha13.ir",
+          "port": 8880,
+          "latency_ms": 139.1,
+          "first_seen": "2026-11-29T12:23:50Z"
+        },
+        {
+          "key": "vless://704dfa87-26d2-4535-acb9-348a71c453bb@v1.nimbaha13.ir:8880?encryption=none&host=v1.nimbaha13.ir&path=/dcfrtt&security=none&type=ws#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "v1.nimbaha13.ir",
+          "port": 8880,
+          "latency_ms": 139.1,
+          "first_seen": "2026-11-29T12:23:50Z"
         }
       ],
       "total_working": 2,
       "total": 2,
-      "flag": "🇪🇸"
-    },
-    "Turkey": {
-      "best": "vless://50414e45-4c5f-5a45-5553-647c99716a54@172.67.168.139:443?fp=firefox&host=1pzep5e9up1s.b7zk1gewun8s.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F647c99716a54%2Floc-0&security=tls&sni=1pzep5e9up1s.b7zk1gewun8s.workers.dev&type=ws#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%2C%20Nilufer%20%7C%20%5BBL%5D",
-      "top10": [
-        {
-          "key": "vless://50414e45-4c5f-5a45-5553-647c99716a54@172.67.168.139:443?fp=firefox&host=1pzep5e9up1s.b7zk1gewun8s.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F647c99716a54%2Floc-0&security=tls&sni=1pzep5e9up1s.b7zk1gewun8s.workers.dev&type=ws#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%2C%20Nilufer%20%7C%20%5BBL%5D",
-          "host": "172.67.168.139",
-          "port": 443,
-          "latency_ms": 9.6,
-          "first_seen": "2026-11-29T03:11:44Z"
-        },
-        {
-          "key": "vless://50414e45-4c5f-5a45-5553-647c99716a54@104.21.26.207:443?fp=firefox&host=1pzep5e9up1s.b7zk1gewun8s.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F647c99716a54%2Floc-0&security=tls&sni=1pzep5e9up1s.b7zk1gewun8s.workers.dev&type=ws#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%2C%20Nilufer%20%7C%20%5BBL%5D",
-          "host": "104.21.26.207",
-          "port": 443,
-          "latency_ms": 9.9,
-          "first_seen": "2026-11-29T03:11:44Z"
-        },
-        {
-          "key": "vless://9c69546a-e435-4037-bc63-f9e5829a8be3@static.lormit.digital:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=k_DjUz2cP6QGuDVwyvTrk3QTuJVntXCPjxJmO-UZchI&security=reality&sid=9f07e56cfce2b9a3&sni=static.lormit.digital&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%2C%20Istanbul%20%7C%20%5BBL%5D",
-          "host": "static.lormit.digital",
-          "port": 443,
-          "latency_ms": 133.6,
-          "first_seen": "2026-11-29T03:11:44Z"
-        }
-      ],
-      "total_working": 3,
-      "total": 3,
       "flag": "🇹🇷"
     },
     "United States": {
-      "best": "vless://b919e303-fc61-490b-932e-0db7ced5f4d4@cf.cnno.de:443?security=tls&type=ws&path=%2Fws&host=argo-n507-p20000.carolyn123.com&packetEncoding=xudp&sni=argo-n507-p20000.carolyn123.com&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Buffalo%20%7C%20%5BBL%5D",
+      "best": "vless://b919e303-fc61-490b-932e-0db7ced5f4d4@cf.cnno.de:443?encryption=none&security=tls&sni=argo-n507-p20000.carolyn123.com&type=ws&host=argo-n507-p20000.carolyn123.com&path=%2Fws&allowInsecure=0&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
       "top10": [
         {
-          "key": "vless://b919e303-fc61-490b-932e-0db7ced5f4d4@cf.cnno.de:443?security=tls&type=ws&path=%2Fws&host=argo-n507-p20000.carolyn123.com&packetEncoding=xudp&sni=argo-n507-p20000.carolyn123.com&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Buffalo%20%7C%20%5BBL%5D",
+          "key": "vless://b919e303-fc61-490b-932e-0db7ced5f4d4@cf.cnno.de:443?encryption=none&security=tls&sni=argo-n507-p20000.carolyn123.com&type=ws&host=argo-n507-p20000.carolyn123.com&path=%2Fws&allowInsecure=0&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
           "host": "cf.cnno.de",
           "port": 443,
-          "latency_ms": 8.5,
-          "first_seen": "2026-11-29T03:11:44Z"
+          "latency_ms": 1.5,
+          "first_seen": "2026-11-29T12:23:51Z"
         },
         {
-          "key": "vless://53580685-9d8b-42ca-9b84-c93765d9b952@cf.877774.xyz:443?security=tls&type=ws&path=%2Fvl-53580685&host=institutes-creativity-cards-affairs.trycloudflare.com&packetEncoding=xudp&sni=institutes-creativity-cards-affairs.trycloudflare.com&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "cf.877774.xyz",
+          "key": "vless://b919e303-fc61-490b-932e-0db7ced5f4d4@cf.cnno.de:443?security=tls&type=ws&path=%2Fws&host=argo-n507-p20000.carolyn123.com&packetEncoding=xudp&sni=argo-n507-p20000.carolyn123.com&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "cf.cnno.de",
           "port": 443,
-          "latency_ms": 8.7,
-          "first_seen": "2026-11-29T03:11:44Z"
+          "latency_ms": 1.7,
+          "first_seen": "2026-11-29T12:23:51Z"
         },
         {
-          "key": "vless://53580685-9d8b-42ca-9b84-c93765d9b952@8.47.69.0:443?encryption=none&fp=firefox&host=institutes-creativity-cards-affairs.trycloudflare.com&path=/vl-53580685&security=tls&sni=institutes-creativity-cards-affairs.trycloudflare.com&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
-          "host": "8.47.69.0",
+          "key": "vless://b919e303-fc61-490b-932e-0db7ced5f4d4@162.159.135.234:443?type=ws&path=%2Fws&host=argo-n507-p20000.carolyn123.com&security=tls&sni=argo-n507-p20000.carolyn123.com&allowInsecure=0&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D",
+          "host": "162.159.135.234",
           "port": 443,
-          "latency_ms": 9.4,
-          "first_seen": "2026-11-29T03:11:44Z"
+          "latency_ms": 1.8,
+          "first_seen": "2026-11-29T12:23:51Z"
         },
         {
-          "key": "vless://8251213a-d8d8-4386-990e-eb278943292d@18.144.176.31:443?security=reality&encryption=none&pbk=fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o&headerType=none&fp=chrome&spx=%2FM3krW2UmQnh59rW&type=tcp&flow=xtls-rprx-vision&sni=www.amd.com&sid=99d2b87fbd#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20San%20Jose%20%7C%20%5BBL%5D",
-          "host": "18.144.176.31",
+          "key": "vless://419032d7-2247-49c9-85c8-cc454b7c11d6@cf.090227.xyz:443?encryption=none&security=tls&sni=tiffany-capability-very-apartments.trycloudflare.com&type=ws&host=tiffany-capability-very-apartments.trycloudflare.com&path=%2Fvl-419032d7&allowInsecure=0&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Columbus%20%7C%20%5BBL%5D",
+          "host": "cf.090227.xyz",
           "port": 443,
-          "latency_ms": 18.4,
-          "first_seen": "2026-11-29T03:11:44Z"
-        },
-        {
-          "key": "vless://8251213a-d8d8-4386-990e-eb278943292d@18.144.176.31:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o&security=reality&sid=99d2b87fbd&sni=www.amd.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20San%20Jose%20%7C%20%5BBL%5D",
-          "host": "18.144.176.31",
-          "port": 443,
-          "latency_ms": 19.3,
-          "first_seen": "2026-11-29T03:11:44Z"
+          "latency_ms": 1.8,
+          "first_seen": "2026-11-29T12:23:51Z"
         }
       ],
-      "total_working": 5,
-      "total": 5,
+      "total_working": 4,
+      "total": 4,
       "flag": "🇺🇸"
     }
   },
@@ -754,46 +642,10 @@
     "total": 0
   },
   "w_other": {
-    "best": "vless://cdb0d0b3-9a61-4bdc-b2be-0119e4471f54@37.18.14.156:1505?security=reality&sni=iv.kommersant.ru&pbk=5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw&sid=a5bd715862513387&type=grpc&serviceName=grpc&fp=qq#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%5B%2ACIDR%5D%20CDN",
-    "top10": [
-      {
-        "key": "vless://cdb0d0b3-9a61-4bdc-b2be-0119e4471f54@37.18.14.156:1505?security=reality&sni=iv.kommersant.ru&pbk=5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw&sid=a5bd715862513387&type=grpc&serviceName=grpc&fp=qq#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%5B%2ACIDR%5D%20CDN",
-        "host": "37.18.14.156",
-        "port": 1505,
-        "latency_ms": 163.1,
-        "first_seen": "2026-11-29T03:11:44Z"
-      },
-      {
-        "key": "vless://cdb0d0b3-9a61-4bdc-b2be-0119e4471f54@37.18.14.156:1505?security=reality&sni=iv.kommersant.ru&pbk=5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw&sid=a5bd715862513387&type=grpc&serviceName=grpc&fp=safari#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%5B%2ACIDR%5D%20CDN",
-        "host": "37.18.14.156",
-        "port": 1505,
-        "latency_ms": 164.7,
-        "first_seen": "2026-11-29T03:11:44Z"
-      },
-      {
-        "key": "vless://cdb0d0b3-9a61-4bdc-b2be-0119e4471f54@37.18.14.156:1505?security=reality&sni=iv.kommersant.ru&pbk=5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw&sid=a5bd715862513387&type=grpc&serviceName=grpc&fp=android#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%5B%2ACIDR%5D%20CDN",
-        "host": "37.18.14.156",
-        "port": 1505,
-        "latency_ms": 165.6,
-        "first_seen": "2026-11-29T03:11:44Z"
-      },
-      {
-        "key": "vless://cdb0d0b3-9a61-4bdc-b2be-0119e4471f54@37.18.14.156:1505?security=reality&sni=iv.kommersant.ru&pbk=5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw&sid=a5bd715862513387&type=grpc&serviceName=grpc&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%5B%2ACIDR%5D%20CDN",
-        "host": "37.18.14.156",
-        "port": 1505,
-        "latency_ms": 170.7,
-        "first_seen": "2026-11-29T03:11:44Z"
-      },
-      {
-        "key": "vless://cdb0d0b3-9a61-4bdc-b2be-0119e4471f54@37.18.14.156:1505?security=reality&sni=iv.kommersant.ru&pbk=5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw&sid=a5bd715862513387&type=grpc&serviceName=grpc&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%5B%2ACIDR%5D%20CDN",
-        "host": "37.18.14.156",
-        "port": 1505,
-        "latency_ms": 174.9,
-        "first_seen": "2026-11-29T03:11:44Z"
-      }
-    ],
-    "total_working": 5,
-    "total": 5
+    "best": null,
+    "top10": [],
+    "total_working": 0,
+    "total": 0
   },
   "russia": {
     "best": null,
